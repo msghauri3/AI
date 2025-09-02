@@ -1,0 +1,78 @@
+[
+  {
+    "content": "Our company, TechInnovate Inc., is a leading provider of AI-powered solutions for businesses. We specialize in natural language processing, computer vision, and machine learning applications. Founded in 2020, we serve clients across various industries including healthcare, finance, and e-commerce.",
+    "metadata": {"source": "company_intro", "type": "general_info"}
+  },
+  {
+    "content": "Mission: To democratize AI technology and make it accessible to businesses of all sizes. Vision: To be the world's most trusted AI solutions provider. Values: Innovation, Integrity, Customer Success, and Collaboration.",
+    "metadata": {"source": "mission_statement", "type": "company_values"}
+  },
+  {
+    "content": "Products: 1. VoiceRAG - Voice-enabled retrieval augmented generation system. 2. VisionAI - Computer vision platform for object detection. 3. DataInsight - Predictive analytics tool. Services: Custom AI development, AI consulting, and training programs.",
+    "metadata": {"source": "products_services", "type": "offerings"}
+  },
+  {
+    "content": "Working hours: Monday to Friday, 9:00 AM to 6:00 PM. Remote work policy: Employees can work remotely 3 days per week. Vacation policy: 20 days paid vacation per year, plus public holidays.",
+    "metadata": {"source": "hr_policies", "type": "hr"}
+  }
+]
+
+
+[
+  {
+    "content": "Bahria Town Pakistan is a private real estate development company and one of the largest housing societies in South Asia. It was founded by Malik Riaz Hussain in the late 1990s. The company has grown into a real estate empire, often compared to small private cities inside Pakistan, attracting both local and overseas Pakistanis due to its secure and high-standard lifestyle.",
+    "metadata": {
+      "source": "company_introduction",
+      "type": "general_info",
+      "category": "overview"
+    }
+  },
+  {
+    "content": "Bahria Town is a master-planned, gated housing community known for modern infrastructure, luxury facilities, and secure living. It operates in major cities of Pakistan including Islamabad, Rawalpindi, Lahore, and Karachi.",
+    "metadata": {
+      "source": "company_operations",
+      "type": "operations",
+      "category": "locations"
+    }
+  },
+  {
+    "content": "Bahria Town features well-planned residential and commercial plots, villas, and apartments. It offers modern amenities such as schools, hospitals, shopping malls, parks, cinemas, and mosques. The infrastructure includes wide roads, underground electricity, and reliable utilities.",
+    "metadata": {
+      "source": "infrastructure",
+      "type": "facilities",
+      "category": "amenities"
+    }
+  },
+  {
+    "content": "Bahria Town is known for iconic landmarks including Grand Jamia Mosque (in Lahore and Karachi), Eiffel Tower replica, Bahria Icon Tower in Karachi, and Safari parks. These landmarks contribute to its unique identity and appeal.",
+    "metadata": {
+      "source": "landmarks",
+      "type": "attractions",
+      "category": "features"
+    }
+  },
+  {
+    "content: "Despite its success, Bahria Town has faced legal challenges and land acquisition disputes. In 2019, Bahria Town Karachi reached a 460 billion PKR settlement with the Supreme Court of Pakistan over land issues. The company has been involved in various Supreme Court cases.",
+    "metadata": {
+      "source": "legal_info",
+      "type": "legal",
+      "category": "controversies"
+    }
+  },
+  {
+    "content": "The company was founded by Malik Riaz Hussain and has become one of the most prominent real estate developers in Pakistan. It is recognized for transforming the real estate landscape with its large-scale, integrated housing projects.",
+    "metadata": {
+      "source": "founder_info",
+      "type": "leadership",
+      "category": "management"
+    }
+  },
+  {
+    "content": "Bahria Town offers various property types including residential plots, commercial plots, villas, and apartments. The projects are known for their modern design, security features, and comprehensive community living facilities.",
+    "metadata": {
+      "source": "property_types",
+      "type": "products",
+      "category": "offerings"
+    }
+  }
+]
